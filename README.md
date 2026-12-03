@@ -82,24 +82,5 @@ Full operations resumed from HQ on the new integrated system, with uninterrupted
 
 ---
 
-## Coming Next - قصص لسه هنوثقها
-
-### Case Study 4: [العنوان لما تفتكر القصة]
-**Situation:**
-**My Role:**
-**Action:**
-**Result:**
-
-### Case Study 5: [العنوان]
-**Situation:**
-**My Role:**
-**Action:**
-**Result:**
-
-### Courses & Skills - هنكملها مع بعض
-- Advanced Excel / Pivot Tables / Reporting
-- Operations Coordination
-- Emergency Communications Systems
-
 ---
 *This portfolio is built from real field experience. Details are shared without sensitive operational data.*
