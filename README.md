@@ -1,8 +1,8 @@
-# Portfolio - Operations & Communications
+# Portfolio - Operations & Communications - Mohamed Abdalla
 
 ## About
 Specialist in Operations Coordination, Emergency Communications, and Data Reporting.
-Focus: Building reliable systems, managing operations under pressure, and keeping critical services running without interruption.
+Focus: Building reliable systems, managing operations under pressure, and keeping critical services running without interruption. Now applying the same discipline to AI-assisted data analysis.
 
 ---
 
@@ -22,7 +22,7 @@ Service continued uninterrupted on the backup system. All vehicles were refitted
 
 ### النسخة العربي
 **إعادة تشغيل طارئة لشبكة لاسلكي النجدة - 2006**
-المسؤول التقني عن العملية، تحت رئاستي فريق التنفيذ. تم استدعاء الأفراد المتاحين وتنظيم وردية طوارئ ليلية. تم استقبال أكتر من 20 عربية في المقر، إعادة تجهيزها بأجهزة تعمل بالنظام القديم، وإخراجها للخدمة مرة تانية. انتهاء تجهيز كل العربيات الساعة 10 صباحاً، بدون توقف للخدمة.
+المسؤول التقني عن العملية. تم استدعاء الأفراد المتاحين وتنظيم وردية طوارئ ليلية. تم استقبال أكتر من 20 عربية في المقر، إعادة تجهيزها بأجهزة تعمل بالنظام القديم، وإخراجها للخدمة مرة تانية. انتهاء تجهيز كل العربيات الساعة 10 صباحاً، بدون توقف للخدمة.
 
 ---
 
@@ -82,5 +82,47 @@ Full operations resumed from HQ on the new integrated system, with uninterrupted
 
 ---
 
+## Case Study 4: Building AI Skill for Monthly Churn Dashboard - Dec 2026
+
+### Situation
+Attended a Microsoft webinar (in English) about AI Agents. My Microsoft account did not allow building Agents.
+
+### My Role
+Self-directed builder - learned the concept and implemented it on another platform.
+
+### Action
+Implemented the same idea as a Skill in Gemini:
+- Skill name: monthly-churn-helper / Dashboard KPI Helper
+- Purpose: Explain and calculate Monthly Customer Churn Rate using strict cohort-based rules
+- Tested with real cohort data
+
+### Test Results - Real Run
+**Cohort January 2026 - Starting 200 customers:**
+- January: Churned 10 - Churn = 5.00%
+- February: Churned 15 - Churn = 7.50%
+- March: Churned 12 - Churn = 6.00%
+
+**Cohort February 2026 - Starting 180 customers:**
+- February: Churned 8 - Churn = 4.44%
+- March: Churned 10 - Churn = 5.56%
+
+Skill correctly applied exclusions: no mid-month signups, pending cancellations still active, inactive-only accounts, resubscriptions active.
+
+### Result
+Skill installed and working. It turns customer data into a clear churn KPI and dashboard table, with correct cohort-based calculations.
+
+### النسخة العربي
+**بناء Skill لتحليل الـ Churn - ديسمبر 2026**
+حضرت ويبينار Microsoft عن AI Agents بالإنجليزي. حساب Microsoft مش بيسمح ببناء Agents، فنفذت نفس الفكرة كـ Skill على Gemini، اسمها monthly-churn-helper / Dashboard KPI Helper. جربتها ببيانات حقيقية: كوهورت يناير 200 عميل، Churn 5% و 7.5% و 6%، وكوهورت فبراير 180 عميل، Churn 4.44% و 5.56%. الـ Skill اشتغلت وحسبت صح، مع تطبيق Exclusions، وطلعت Dashboard KPI Table.
+
 ---
-*This portfolio is built from real field experience. Details are shared without sensitive operational data.*
+
+## Skills
+- Operations Coordination & Emergency Communications
+- Wired / Wireless Communications, Telephony, Data Center, Electrical Power
+- Advanced Excel / Pivot Tables / Reporting - 25+ years
+- AI Skills - Gemini Skills, Cohort-based Churn Analysis, Dashboard KPI
+- Data Analysis & Decision Support
+
+---
+*Built from real field experience. Details shared without sensitive operational data.*
